@@ -1,8 +1,14 @@
 Name - Aravind Sheri, Class ID - 36, Team - 10-2
 
+Technical Partner : Sharath Koppu, Class ID - 13, Team - 10-2
+
+Wiki Link : https://github.com/sharathk91/ASE-ICP-Spring-2018/wiki/ICP-%2310:-Deployment-of-Application-into-Heroku
+
 Problem Statement:
 Make changes to Heroku app:
 1. Change the web service needed for your project and deploy it to cloud
+
+Source Code: https://github.com/sheriaravind/ICP10
 
 Steps involved in Creating the application and deployment in Heroku Cloud:
 
