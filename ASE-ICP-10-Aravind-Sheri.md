@@ -24,6 +24,16 @@ Steps involved in Creating the application and deployment in Heroku Cloud:
 10. By this methodology we can create applications and deploy remotely.
 
 Screenshots:
+![Heroku Profile](git push --set-upstream https://git.heroku.com/young-brook-37516.git master)
 
+![Project](https://raw.githubusercontent.com/sheriaravind/ICP10/master/Documentation/Images/Project.PNG)
 
+![Application created in Heroku](https://raw.githubusercontent.com/sheriaravind/ICP10/master/Documentation/Images/Created%20Heroku%20App%20and%20pushed%20into%20git.PNG)
 
+![App setup in Heroku](https://raw.githubusercontent.com/sheriaravind/ICP10/master/Documentation/Images/Application%20Setup%20in%20Heroku.PNG)
+
+![App in Heroku](https://raw.githubusercontent.com/sheriaravind/ICP10/master/Documentation/Images/Application%20in%20Heroku.PNG)
+
+![Application](https://raw.githubusercontent.com/sheriaravind/ICP10/master/Documentation/Images/Application.PNG)
+
+![Image Prediction](https://raw.githubusercontent.com/sheriaravind/ICP10/master/Documentation/Images/Image%20prediction.PNG)
